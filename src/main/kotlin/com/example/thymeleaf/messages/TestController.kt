@@ -1,4 +1,4 @@
-package com.example.demo
+package com.example.thymeleaf.messages
 
 import org.springframework.context.MessageSource
 import org.springframework.stereotype.Controller
