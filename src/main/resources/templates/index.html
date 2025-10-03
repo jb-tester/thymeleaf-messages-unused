@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>thymeleaf messages test</title>
+</head>
+<body>
+<h1>test messages</h1>
+
+<h3>Message using #messages.msg expression (no reference to key):</h3>
+<p th:text="${message ?: #messages.msg('thymeleaf.messages.prop1')}"></p>
+
+<h3>Message using inline expression (not supported, IDEA-151993):</h3>
+<p>[[#{thymeleaf.messages.prop2}]]</p>
+
+<h3>Message using standard syntax (works ok):</h3>
+<p th:text="#{thymeleaf.messages.prop3}"></p>
+
+</body>
+</html>
